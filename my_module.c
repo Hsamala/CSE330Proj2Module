@@ -3,7 +3,7 @@
 #include <linux/kernel.h>    
 
 MODULE_LICENSE("GPL");    
-MODULE_AUTHOR("Linus Torvalds");  
+MODULE_AUTHOR("Herald Samala");  
 
 static int intParameter = 0;
 static char *charParameter = "default";
